@@ -1,14 +1,20 @@
 import React from 'react'
-import { StyleSheet, Text, View } from 'react-native'
+import { SafeAreaView, StyleSheet, Text } from 'react-native'
 
 const index = () => {
   return (
-    <View>
-      <Text>index</Text>
-    </View>
+        <SafeAreaView style={{flex:1,justifyContent:'center',alignItems:'center'}}>
+      <Text style={styles.word}>Nano Banana Hackathon
+      </Text>
+    </SafeAreaView>
   )
 }
 
 export default index
 
-const styles = StyleSheet.create({})
+const styles = StyleSheet.create({
+  word:{
+    fontSize:30,
+    color:'blue'
+  }
+})
